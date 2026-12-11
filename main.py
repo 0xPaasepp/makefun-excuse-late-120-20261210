@@ -13,10 +13,10 @@ person would actually admit out loud.
 
 import os
 
-LINE = (
-    "A goose claimed my driveway as its territory this morning, "
-    "and I am not fighting a goose before coffee."
-)
+SETUP = "A goose claimed my driveway as its territory this morning, "
+PUNCHLINE = "and I am not fighting a goose before coffee."
+
+LINE = SETUP + PUNCHLINE
 
 OUTPUT_PATH = os.path.join(
     os.environ.get("MAKEFUN_OUTPUT_DIR", "/output"), "entry.txt"
